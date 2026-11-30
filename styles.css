@@ -11,7 +11,7 @@ img{display:block;max-width:100%}
 a{color:inherit}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
 section{padding:88px 0}
-.eyebrow{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:12px}
+.eyebrow{font: size 15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:12px}
 h1,h2,h3{line-height:1.15;letter-spacing:-.02em}
 h2{font-size:clamp(28px,4vw,40px);font-weight:600;margin-bottom:16px}
 h3{font-size:19px;font-weight:600;margin-bottom:8px}
@@ -80,7 +80,6 @@ nav ul a:not(.btn):hover::after{transform:scaleX(1)}
 .svc div{padding:28px}
 .svc p{color:var(--ink-2)}
 
-/* projects */
 
 /* projects */
 .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
